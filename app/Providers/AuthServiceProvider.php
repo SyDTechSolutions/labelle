@@ -37,5 +37,8 @@ class AuthServiceProvider extends ServiceProvider
                 return true;
             }
         });
+
+        // Time clock package: device enrollment, credentials, reports and corrections.
+        Gate::define('time-clock.admin', fn ($user) => $user->hasRole('admin'));
     }
 }

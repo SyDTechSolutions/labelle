@@ -44,6 +44,7 @@
         </main>
 
         <flash message="{{ session()->get('flash_message') }}" type="{{ session()->get('flash_message_level') }}" ></flash>
+        <time-clock-punch-modal></time-clock-punch-modal>
         @if(Auth::check() && auth()->user()->hasRole('admin'))
             <caja-modal></caja-modal>
         @endif

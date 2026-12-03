@@ -14,6 +14,7 @@
         "laravel/ui": "^4.6",
         "maatwebsite/excel": "^3.1",
         "mike42/escpos-php": "^3.0",
+        "santiago1801/time-clock": "dev-master",
         "spatie/laravel-backup": "^9.0"
     },
     "require-dev": {
@@ -72,5 +73,11 @@
         }
     },
     "minimum-stability": "dev",
-    "prefer-stable": true
+    "prefer-stable": true,
+    "repositories": {
+        "time-clock": {
+            "type": "vcs",
+            "url": "https://github.com/Santiago1801/time-clock"
+        }
+    }
 }

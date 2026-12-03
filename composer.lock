@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "dc5f15c6545b602aed2a7a720280e3ca",
+    "content-hash": "bf979892d184a722daf3d9e8def1478b",
     "packages": [
         {
             "name": "barryvdh/laravel-dompdf",
@@ -4562,6 +4562,63 @@
                 "source": "https://github.com/MyIntervals/PHP-CSS-Parser/tree/v9.5.0"
             },
             "time": "2026-09-20T15:02:00+00:00"
+        },
+        {
+            "name": "santiago1801/time-clock",
+            "version": "dev-master",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/Santiago1801/time-clock.git",
+                "reference": "9352039f88257745351d6f2dc65a6da5ec919c7c"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/Santiago1801/time-clock/zipball/9352039f88257745351d6f2dc65a6da5ec919c7c",
+                "reference": "9352039f88257745351d6f2dc65a6da5ec919c7c",
+                "shasum": ""
+            },
+            "require": {
+                "laravel/framework": "^11.0 || ^12.0",
+                "maatwebsite/excel": "^3.1",
+                "php": "^8.2"
+            },
+            "require-dev": {
+                "orchestra/testbench": "^9.0 || ^10.0",
+                "phpunit/phpunit": "^11.0"
+            },
+            "default-branch": true,
+            "type": "library",
+            "extra": {
+                "laravel": {
+                    "providers": [
+                        "Sd\\TimeClock\\TimeClockServiceProvider"
+                    ]
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "Sd\\TimeClock\\": "src/"
+                }
+            },
+            "autoload-dev": {
+                "psr-4": {
+                    "Sd\\TimeClock\\Tests\\": "tests/"
+                }
+            },
+            "scripts": {
+                "test": [
+                    "phpunit"
+                ]
+            },
+            "license": [
+                "MIT"
+            ],
+            "description": "Server-side time clock (punch in/out) for Laravel applications.",
+            "support": {
+                "source": "https://github.com/Santiago1801/time-clock/tree/master",
+                "issues": "https://github.com/Santiago1801/time-clock/issues"
+            },
+            "time": "2026-12-03T14:17:10+00:00"
         },
         {
             "name": "spatie/db-dumper",
@@ -10175,7 +10232,9 @@
     ],
     "aliases": [],
     "minimum-stability": "dev",
-    "stability-flags": {},
+    "stability-flags": {
+        "santiago1801/time-clock": 20
+    },
     "prefer-stable": true,
     "prefer-lowest": false,
     "platform": {

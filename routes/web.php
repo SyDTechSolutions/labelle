@@ -248,3 +248,6 @@ Route::resource('electronicinvoice', ElectronicInvoiceController::class);
 }); // Fin del middleware group app.type
 
 // LZL6OBy>1u EZACR
+
+// Time clock admin page (package API routes live under /time-clock)
+Route::view('/control-horas', 'time-clock.index')->middleware(['auth', 'can:time-clock.admin']);

@@ -100,6 +100,7 @@
                           @endif
                           <a class="dropdown-item" href="/products">Inventario</a>
                           <a class="dropdown-item" href="/taxes">Impuestos</a>
+                          <a class="dropdown-item" href="/control-horas">Control de Horas</a>
                           @if(config('app.type') === 'full')
                           <a class="dropdown-item" href="/electronicinvoice">Factura de Compra</a>
                           @endif
@@ -112,6 +113,9 @@
 
             <!-- Right Side Of Navbar -->
             <ul class="navbar-nav ml-auto">
+                <li class="nav-item mr-2">
+                    <button type="button" class="btn btn-outline-light btn-sm mt-1" data-toggle="modal" data-target="#timeClockPunchModal">Marcar</button>
+                </li>
                 <!-- Authentication Links -->
                 @guest
                     <li><a class="nav-link" href="{{ route('login') }}">{{ __('Login') }}</a></li>
