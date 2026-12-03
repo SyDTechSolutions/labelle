@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "bf979892d184a722daf3d9e8def1478b",
+    "content-hash": "dd88b3b25e7abcd4e7e9ad74bd11fd9d",
     "packages": [
         {
             "name": "barryvdh/laravel-dompdf",
@@ -4565,7 +4565,7 @@
         },
         {
             "name": "santiago1801/time-clock",
-            "version": "dev-master",
+            "version": "v0.1.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/Santiago1801/time-clock.git",
@@ -4586,7 +4586,6 @@
                 "orchestra/testbench": "^9.0 || ^10.0",
                 "phpunit/phpunit": "^11.0"
             },
-            "default-branch": true,
             "type": "library",
             "extra": {
                 "laravel": {
@@ -4615,7 +4614,7 @@
             ],
             "description": "Server-side time clock (punch in/out) for Laravel applications.",
             "support": {
-                "source": "https://github.com/Santiago1801/time-clock/tree/master",
+                "source": "https://github.com/Santiago1801/time-clock/tree/v0.1.0",
                 "issues": "https://github.com/Santiago1801/time-clock/issues"
             },
             "time": "2026-12-03T14:17:10+00:00"
@@ -10232,9 +10231,7 @@
     ],
     "aliases": [],
     "minimum-stability": "dev",
-    "stability-flags": {
-        "santiago1801/time-clock": 20
-    },
+    "stability-flags": {},
     "prefer-stable": true,
     "prefer-lowest": false,
     "platform": {
