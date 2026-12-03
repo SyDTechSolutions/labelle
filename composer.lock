@@ -4565,16 +4565,16 @@
         },
         {
             "name": "santiago1801/time-clock",
-            "version": "v0.1.0",
+            "version": "v0.1.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/Santiago1801/time-clock.git",
-                "reference": "9352039f88257745351d6f2dc65a6da5ec919c7c"
+                "reference": "2dc872147d1fbbcfb308f54b3b6142e5abd488f9"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Santiago1801/time-clock/zipball/9352039f88257745351d6f2dc65a6da5ec919c7c",
-                "reference": "9352039f88257745351d6f2dc65a6da5ec919c7c",
+                "url": "https://api.github.com/repos/Santiago1801/time-clock/zipball/2dc872147d1fbbcfb308f54b3b6142e5abd488f9",
+                "reference": "2dc872147d1fbbcfb308f54b3b6142e5abd488f9",
                 "shasum": ""
             },
             "require": {
@@ -4614,10 +4614,10 @@
             ],
             "description": "Server-side time clock (punch in/out) for Laravel applications.",
             "support": {
-                "source": "https://github.com/Santiago1801/time-clock/tree/v0.1.0",
+                "source": "https://github.com/Santiago1801/time-clock/tree/v0.1.1",
                 "issues": "https://github.com/Santiago1801/time-clock/issues"
             },
-            "time": "2026-12-03T14:17:10+00:00"
+            "time": "2026-12-03T14:49:21+00:00"
         },
         {
             "name": "spatie/db-dumper",
