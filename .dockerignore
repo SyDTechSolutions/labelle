@@ -13,6 +13,11 @@ Dockerfile
 .dockerignore
 stack.env
 
+# Environment files (variables come from Portainer / docker-compose `environment`)
+.env
+.env.*
+!.env.example
+
 # IDE
 .idea
 .vscode
