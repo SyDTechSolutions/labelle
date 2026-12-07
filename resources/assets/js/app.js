@@ -87,6 +87,12 @@ Vue.component('barcode-scanner', require('./components/BarcodeScanner.vue').defa
 Vue.component('electronic-invoice', require('./components/ElectronicInvoiceForm.vue').default);
 
 Vue.component('product-quantity', require('./components/ProductQuantity.vue').default);
+
+// Time clock package (published with: php artisan vendor:publish --tag=time-clock-assets)
+window.timeClockMessages = require('./vendor/time-clock/messages/es').default;
+Vue.component('time-clock-punch-modal', require('./vendor/time-clock/components/TimeClockPunchModal.vue').default);
+Vue.component('time-clock-report', require('./vendor/time-clock/components/TimeClockReport.vue').default);
+Vue.component('time-clock-admin', require('./vendor/time-clock/components/TimeClockAdmin.vue').default);
 Vue.component('duplicate-product-modal', require('./components/DuplicateProductModal.vue').default);
 
 
